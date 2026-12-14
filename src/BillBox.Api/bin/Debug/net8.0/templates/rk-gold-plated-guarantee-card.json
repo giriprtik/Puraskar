@@ -1,0 +1,65 @@
+{
+  "id": "rk-gold-plated-guarantee-card",
+  "displayName": "आर. के. गोल्ड प्लेटेड ज्वेलरी — Guarantee Card",
+  "match": {
+    "pans": [ "602688415" ],
+    "nameContainsAny": [ "आर. के. गोल्ड प्लेटेड", "RK Gold Plated", "R.K. Gold Plated" ]
+  },
+  "expectedDocumentType": "guarantee_card",
+  "seller": {
+    "name": "RK Gold Plated Jewellery",
+    "pan": "602688415",
+    "address": "बुधहाट चौक, विराटनगर-९",
+    "phones": [ "9810423218", "9715023000" ]
+  },
+  "fields": {
+    "seller.pan":  { "required": true, "pattern": "^602688415$", "minConfidence": 0.8 },
+    "billNumber":  { "required": true, "pattern": "^\\d{1,6}$", "minConfidence": 0.8 },
+    "date":        { "required": true, "minConfidence": 0.75 },
+    "total":       { "required": true, "min": 1, "max": 500000, "minConfidence": 0.8 }
+  },
+  "rules": {
+    "lineItemsMustSumToTotal": true,
+    "totalTolerance": 1,
+    "rejectFutureDates": true,
+    "maxAgeDays": 0,
+    "allowAnomalies": false,
+    "warrantyMonths": 6
+  },
+  "layout": {
+    "invocation": "॥ श्री गणेशाय नमः ॥",
+    "title": "आर. के. गोल्ड प्लेटेड ज्वेलरी",
+    "subtitle": "बुधहाट चौक, विराटनगर-९",
+    "headerLines": [],
+    "labels": {
+      "billNumber": "बि.नं.",
+      "pan": "प्यान नं.",
+      "dateBs": "ग्यारेन्टी कार्ड मिति:",
+      "warranty": "ग्यारेन्टी अवधि:",
+      "warrantyUnit": "महिना",
+      "itemName": "सामानको नाम",
+      "quantity": "परिमाण",
+      "rate": "दर",
+      "amount": "रकम",
+      "rupees": "रु.",
+      "paisa": "पै.",
+      "total": "जम्मा"
+    },
+    "hasPaisaColumn": true,
+    "termsTitle": "नियम एवम् शर्तहरू",
+    "terms": [
+      "ग्यारेन्टी पालीसको मात्र हुन छ । टुट्-फुटको कुनै ग्यारेन्टी हुँदैन ।",
+      "ग्यारेन्टी अवधिमा पालीस गएमा एक पल्टको लागि मात्र रिप्लेसमेन्ट वा रि-पालिस गरिन्छ ।",
+      "ग्यारेन्टी कार्ड बनाई खरीद गरिसकेको सामान साटासाट वा फिर्ता हुँदैन ।",
+      "ग्यारेन्टी अवधिसम्म ग्यारेन्टी कार्ड सुरक्षित राख्नु अनिवार्य छ ।",
+      "गोल्डप्लेटेड पोलिस भएका सामान मात्र लागू हुनेछ, र २ वर्ष सम्म एक्सचेन्ज सुविधा-आधा मूल्यमा ।"
+    ],
+    "footerTitle": "ग्यारेन्टी कार्ड",
+    "footerLines": [
+      "Facebook Page: Rk Gold Plated Jewellery",
+      "नोट: रिप्लेसमेन्ट गर्ने समय दिउँसो १ बजे पछि"
+    ],
+    "phones": [ "9810423218", "9715023000" ],
+    "theme": { "primary": "#8B1E52", "paper": "#FBE4EE" }
+  }
+}

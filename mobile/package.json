@@ -1,0 +1,28 @@
+{
+  "name": "billbox-mobile",
+  "version": "0.2.0",
+  "private": true,
+  "description": "BillBox phone app (Capacitor): the web app bundled inside, talking to the BillBox API.",
+  "scripts": {
+    "setup": "npm install && npm --prefix ../client install",
+    "build:web": "npm --prefix ../client run build && node scripts/copy-web.mjs",
+    "sync": "npm run build:web && cap sync",
+    "sync:ios": "npm run build:web && cap sync ios",
+    "android": "npm run sync && cap open android",
+    "ios": "npm run sync:ios && cap open ios",
+    "open:ios": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/local-notifications": "^9.0.0",
+    "@capacitor/camera": "^9.0.0",
+    "@capacitor/browser": "^9.0.0",
+    "@capacitor/ios": "^9.0.0",
+    "@capacitor/app": "^9.0.2",
+    "cordova-plugin-inappbrowser": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
+  }
+}

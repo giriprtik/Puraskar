@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "BillBox helper for IRD",
+  "version": "0.4.0",
+  "description": "Lets BillBox in your browser fill your bill into IRD's prize form and save the coupon. You still do IRD's security check yourself.",
+  "permissions": [
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://prize.ird.gov.np/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*"
+      ],
+      "js": [
+        "bridge.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}

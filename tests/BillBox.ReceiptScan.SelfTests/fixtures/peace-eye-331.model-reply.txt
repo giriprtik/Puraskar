@@ -1,0 +1,44 @@
+{
+  "documentType": "hotel_bill",
+  "seller": {
+    "name": "Peace Eye Guest House",
+    "nameNative": null,
+    "address": "Lake-Side, Pokhara-6, Nepal",
+    "pan": "300811173",
+    "phones": ["0097761461699"]
+  },
+  "billNumber": "331",
+  "dateRaw": "17-04-13",
+  "dateCalendar": "AD",
+  "dateBs": null,
+  "dateAd": "2013-04-17",
+  "lineItems": [
+    { "description": "Room charge", "quantityRaw": "6", "quantity": 6, "unit": null, "rate": 800, "amount": "4,800.-" },
+    { "description": "cafe", "quantityRaw": null, "quantity": null, "unit": null, "rate": null, "amount": "6030.00" },
+    { "description": "Laundry Service", "quantityRaw": "2.5+1.5", "quantity": null, "unit": null, "rate": 100, "amount": 400 },
+    { "description": "fly ticket $102", "quantityRaw": null, "quantity": null, "unit": null, "rate": null, "amount": "8,955.-" }
+  ],
+  "subtotal": "20,185-",
+  "discount": null,
+  "serviceCharge": null,
+  "vat": 624,
+  "advance": null,
+  "total": "20,810.00",
+  "warrantyMonths": null,
+  "extraFields": {
+    "Name": "Mathew",
+    "Nationality": "USA",
+    "Arr.Date": "13-04-13",
+    "Dep.Date": "19-04-13",
+    "Pax": "1",
+    "Room No": "14",
+    "Room Charge": "800 rs",
+    "In Words": ""
+  },
+  "anomalies": [
+    { "field": "vat", "note": "Printed label 'Advance' crossed out and '13% VAT' written by hand" }
+  ],
+  "fieldConfidence": { "seller.name": 0.98, "seller.pan": 0.97, "billNumber": 0.95, "date": 0.85, "total": 0.9 },
+  "isReceipt": true,
+  "isLegible": true
+}

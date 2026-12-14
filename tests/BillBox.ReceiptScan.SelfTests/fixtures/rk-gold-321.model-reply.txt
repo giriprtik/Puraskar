@@ -1,0 +1,27 @@
+<think>The PAN boxes read ६०२६८८४१५. Bill 321. The first amount 200 is struck out and 150 written.</think>
+```json
+{
+  "documentType": "guarantee_card",
+  "seller": {
+    "name": "Rk Gold Plated Jewellery",
+    "nameNative": "आर. के. गोल्ड प्लेटेड ज्वेलरी",
+    "address": "बुधहाट चौक, विराटनगर-९",
+    "pan": "६०२६८८४१५",
+    "phones": ["9810423218", "9715023000"]
+  },
+  "billNumber": "321",
+  "dateBs": "२०८३/८/१८",
+  "dateAd": null,
+  "lineItems": [
+    { "description": "Fuli", "quantity": "2 pic", "unit": "pic", "rate": null, "amount": "150" },
+    { "description": "Earring (Stainless)", "quantity": 3, "unit": "pic", "rate": null, "amount": 1000 }
+  ],
+  "subtotal": null, "discount": null, "vat": null,
+  "total": "रू 1,150/-",
+  "warrantyMonths": "६",
+  "anomalies": [ { "field": "lineItems[0].amount", "note": "200 struck through, 150 written" } ],
+  "fieldConfidence": { "seller.name": 0.95, "seller.pan": 0.92, "billNumber": 0.97, "dateBs": 0.86, "total": 0.95 },
+  "isReceipt": true,
+  "isLegible": true
+}
+```

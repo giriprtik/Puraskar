@@ -1,0 +1,53 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "BillBox.Api/1.0.0": {
+        "dependencies": {
+          "BillBox.Lottery": "1.0.0",
+          "BillBox.ReceiptScan": "1.0.0"
+        },
+        "runtime": {
+          "BillBox.Api.dll": {}
+        }
+      },
+      "BillBox.Lottery/1.0.0": {
+        "runtime": {
+          "BillBox.Lottery.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BillBox.ReceiptScan/1.0.0": {
+        "runtime": {
+          "BillBox.ReceiptScan.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BillBox.Api/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BillBox.Lottery/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BillBox.ReceiptScan/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

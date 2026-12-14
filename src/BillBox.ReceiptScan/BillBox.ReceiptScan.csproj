@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>BillBox.ReceiptScan</RootNamespace>
+  </PropertyGroup>
+
+  <!-- No NuGet packages: everything comes from the ASP.NET Core shared framework
+       (HttpClientFactory, Options, DI, Logging, System.Text.Json). -->
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+</Project>

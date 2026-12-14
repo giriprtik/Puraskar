@@ -1,0 +1,9 @@
+{
+  "name": "BillBox",
+  "short_name": "BillBox",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2ede5",
+  "theme_color": "#c8102e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

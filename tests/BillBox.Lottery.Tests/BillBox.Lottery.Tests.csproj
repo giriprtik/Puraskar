@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Dependency-free test runner (dotnet run). One case per row of docs/VALIDATION_MATRIX.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\BillBox.Lottery\BillBox.Lottery.csproj" />
+    <None Include="..\..\src\BillBox.Api\bs-calendar.json" Link="bs-calendar.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

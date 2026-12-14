@@ -1,0 +1,12 @@
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.Lottery/bin/Debug/net8.0/BillBox.Lottery.deps.json
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.Lottery/bin/Debug/net8.0/BillBox.Lottery.dll
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.Lottery/bin/Debug/net8.0/BillBox.Lottery.pdb
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.Lottery/obj/Debug/net8.0/BillBox.Lottery.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.Lottery/obj/Debug/net8.0/BillBox.Lottery.AssemblyInfoInputs.cache
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.Lottery/obj/Debug/net8.0/BillBox.Lottery.AssemblyInfo.cs
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.Lottery/obj/Debug/net8.0/BillBox.Lottery.csproj.CoreCompileInputs.cache
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.Lottery/obj/Debug/net8.0/BillBox.Lottery.dll
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.Lottery/obj/Debug/net8.0/refint/BillBox.Lottery.dll
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.Lottery/obj/Debug/net8.0/BillBox.Lottery.pdb
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.Lottery/obj/Debug/net8.0/ref/BillBox.Lottery.dll
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.Lottery/obj/Debug/net8.0/BillBox..421DCA8B.Up2Date

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- IRD Taxpayer Incentive Gift Programme 2083: entities, validation rules, draw cycles and edge-case handling.
+       Plain .NET, no packages, no ASP.NET: the API, the tests and a future EF Core layer all reference it. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>BillBox.Lottery</RootNamespace>
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+
+</Project>

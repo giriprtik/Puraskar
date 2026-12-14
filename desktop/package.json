@@ -1,0 +1,22 @@
+{
+  "name": "billbox-desktop",
+  "version": "0.3.0",
+  "private": true,
+  "description": "BillBox for Mac: the app in its own window, with IRD enrolment done inside the app.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --mac --dir",
+    "dist": "electron-builder --mac dmg"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "np.prajwal.billbox.desktop",
+    "productName": "BillBox",
+    "files": ["main.js", "preload.js"],
+    "mac": { "category": "public.app-category.finance", "target": ["dir", "dmg"] }
+  }
+}

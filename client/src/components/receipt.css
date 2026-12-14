@@ -1,0 +1,99 @@
+/*
+  Digital bill (ReceiptCard). Fixed colours, not the app theme, so the card looks the same in dark mode and in print.
+  --inv-brand / --inv-brand-soft come from the seller's PAN (a stable colour per shop).
+  No letter-spacing on Devanagari text: it breaks conjunct shaping.
+*/
+.inv {
+  --inv-ink: #1d1a16; --inv-mut: #6b645a; --inv-line: #ebe5da; --inv-paper: #fffdf9; --inv-acc: #c8102e;
+  container-type: inline-size;
+  position: relative; width: 100%; max-width: 760px; margin: 0 auto; overflow: hidden;
+  font-family: "NepDigits", "Poppins", "Noto Sans Devanagari", system-ui, sans-serif; font-feature-settings: "tnum";
+  color: var(--inv-ink); background: var(--inv-paper); color-scheme: light;
+  border: 1px solid var(--inv-line); border-radius: 18px;
+  box-shadow: 0 1px 2px rgba(29, 26, 22, .06), 0 12px 32px -12px rgba(29, 26, 22, .18);
+}
+.inv::before { /* brand strip */
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: var(--inv-brand);
+}
+.inv dl, .inv dd, .inv p, .inv h2 { margin: 0; }
+.inv-label, .inv dt { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .07em; color: var(--inv-mut); }
+.inv-strong { font-weight: 600; color: var(--inv-ink); }
+
+/* Header */
+.inv-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 18px; padding: 26px 28px 20px; background: linear-gradient(180deg, var(--inv-brand-soft), var(--inv-paper)); }
+.inv-brand { display: flex; gap: 14px; align-items: center; min-width: 0; }
+.inv-mono { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: var(--inv-brand); color: #fff; font-weight: 700; font-size: 19px; }
+.inv-shop { min-width: 0; }
+.inv-shop h2 { font-size: 22px; line-height: 1.25; font-weight: 700; overflow-wrap: anywhere; }
+.inv-shop-en { font-size: 13.5px; font-weight: 500; color: var(--inv-ink); opacity: .8; }
+.inv-contact { margin-top: 3px !important; font-size: 12.5px; color: var(--inv-mut); overflow-wrap: anywhere; }
+.inv-doc { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 3px; text-align: right; }
+.inv-doc-type { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--inv-acc); border: 1.5px solid currentColor; border-radius: 999px; padding: 3px 11px; }
+.inv-doc-ne { font-size: 13px; color: var(--inv-mut); }
+
+/* Details */
+.inv-meta { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px 22px; padding: 18px 28px; border-top: 1px solid var(--inv-line); border-bottom: 1px solid var(--inv-line); }
+.inv-meta dd { margin-top: 3px; font-size: 14.5px; overflow-wrap: anywhere; }
+.inv-meta dd small { display: block; font-size: 12px; color: var(--inv-mut); }
+.inv-pan { font-family: "JetBrains Mono", ui-monospace, monospace; font-weight: 600; font-size: 15px !important; }
+
+/* Items */
+.inv-items-wrap { padding: 8px 20px 0; }
+.inv-items { width: 100%; border-collapse: collapse; font-size: 14px; }
+.inv-items th { text-align: left; font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .07em; color: var(--inv-mut); padding: 12px 8px 8px; border-bottom: 1.5px solid var(--inv-ink); }
+.inv-items td { padding: 11px 8px; border-bottom: 1px solid var(--inv-line); vertical-align: top; }
+.inv-items tbody tr:last-child td { border-bottom: 0; }
+.inv-items .c-sn { width: 34px; color: var(--inv-mut); }
+.inv-items .c-qty { width: 15%; text-align: center; }
+.inv-items .c-num { width: 17%; text-align: right; white-space: nowrap; }
+.inv-item { display: block; overflow-wrap: anywhere; }
+.inv-item-sub { display: none; font-size: 12px; color: var(--inv-mut); }
+.inv-empty { text-align: center; color: var(--inv-mut); font-style: italic; padding: 18px 8px !important; }
+
+/* Totals */
+.inv-sum { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 300px); gap: 20px 28px; align-items: end; padding: 16px 28px 22px; border-top: 1px solid var(--inv-line); }
+.inv-words p { margin-top: 4px; font-size: 13px; font-style: italic; color: var(--inv-ink); }
+.inv-warranty { margin-top: 10px !important; font-style: normal !important; font-weight: 600; }
+.inv-totals > div { display: flex; justify-content: space-between; gap: 16px; padding: 4px 0; font-size: 14px; }
+.inv-totals dt { align-self: center; }
+.inv-totals dd { font-variant-numeric: tabular-nums; }
+.inv-grand { margin-top: 8px; padding: 12px 14px !important; border-radius: 12px; background: var(--inv-ink); color: #fff; }
+.inv-grand dt { color: #fff; opacity: .85; font-size: 11.5px; }
+.inv-grand dd { font-size: 21px; font-weight: 700; }
+.inv-grand small { font-size: 12px; font-weight: 600; opacity: .8; }
+
+/* IRD coupon stub: a tear-off ticket under a dashed perforation */
+.inv-stub { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 20px; margin: 0; padding: 18px 28px; background: var(--inv-brand-soft); border-top: 2px dashed #d8d0c2; }
+.inv-coupon { margin-top: 3px !important; font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 22px; font-weight: 700; letter-spacing: .04em; color: var(--inv-brand); }
+.inv-coupon.is-empty { font-family: inherit; font-size: 15px; letter-spacing: 0; font-weight: 600; color: var(--inv-mut); }
+.inv-stub-note { font-size: 13px; color: var(--inv-mut); }
+
+/* Footer */
+.inv-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 11px 28px; font-size: 11.5px; color: var(--inv-mut); background: #f6f3ee; border-top: 1px solid var(--inv-line); }
+.inv-stamp { font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: 10.5px; padding: 3px 9px; border-radius: 6px; border: 1.5px solid currentColor; color: var(--inv-ink); }
+.inv-foot.is-verified .inv-stamp, .inv-foot.is-saved .inv-stamp { color: #1f7a4d; }
+.inv-foot.is-needsreview .inv-stamp { color: #8a5a00; }
+.inv-foot.is-rejected .inv-stamp { color: var(--inv-acc); }
+.inv-edited { flex-basis: 100%; color: #8a5a00; }
+
+/* Narrow panels (side-by-side review, small laptops) */
+@container (max-width: 560px) {
+  .inv-head { flex-direction: column-reverse; gap: 12px; padding: 22px 18px 16px; }
+  .inv-doc { flex-direction: row; align-items: center; gap: 8px; }
+  .inv-meta, .inv-stub, .inv-foot { padding-left: 18px; padding-right: 18px; }
+  .inv-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .inv-items-wrap { padding: 4px 10px 0; }
+  .inv-items .c-qty, .inv-items .c-num:not(:last-child) { display: none; }
+  .inv-item-sub { display: block; }
+  .inv-sum { grid-template-columns: 1fr; padding: 14px 18px 18px; }
+  .inv-totals { order: -1; }
+  .inv-shop h2 { font-size: 19px; }
+  .inv-coupon { font-size: 19px; }
+}
+@container (max-width: 340px) { .inv-meta { grid-template-columns: 1fr; } }
+
+/* Print / save PDF: keep colours, drop the shadow */
+@media print {
+  .inv { box-shadow: none; break-inside: avoid; }
+  .inv, .inv * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

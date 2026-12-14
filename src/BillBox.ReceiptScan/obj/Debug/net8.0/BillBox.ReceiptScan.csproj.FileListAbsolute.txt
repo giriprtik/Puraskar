@@ -1,0 +1,12 @@
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.ReceiptScan/bin/Debug/net8.0/BillBox.ReceiptScan.deps.json
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.ReceiptScan/bin/Debug/net8.0/BillBox.ReceiptScan.dll
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.ReceiptScan/bin/Debug/net8.0/BillBox.ReceiptScan.pdb
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.ReceiptScan/obj/Debug/net8.0/BillBox.ReceiptScan.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.ReceiptScan/obj/Debug/net8.0/BillBox.ReceiptScan.AssemblyInfoInputs.cache
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.ReceiptScan/obj/Debug/net8.0/BillBox.ReceiptScan.AssemblyInfo.cs
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.ReceiptScan/obj/Debug/net8.0/BillBox.ReceiptScan.csproj.CoreCompileInputs.cache
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.ReceiptScan/obj/Debug/net8.0/BillBox.ReceiptScan.dll
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.ReceiptScan/obj/Debug/net8.0/refint/BillBox.ReceiptScan.dll
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.ReceiptScan/obj/Debug/net8.0/BillBox.ReceiptScan.pdb
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.ReceiptScan/obj/Debug/net8.0/ref/BillBox.ReceiptScan.dll
+/Users/pratikgiri/Desktop/BillBox6/src/BillBox.ReceiptScan/obj/Debug/net8.0/BillBox..3AD8916F.Up2Date

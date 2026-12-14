@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* BillBox: warm receipt paper, dark ink, Nepal crimson for actions, green for done. */
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, Segoe UI, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-paper: #f2ede5;
+  --color-ink: #1d1a16;
+  --color-mut: #6b645a;
+  --color-card: #fffdf9;
+  --color-line: #e2dbcf;
+  --color-line-soft: #efebe5;
+  --color-acc: #c8102e;
+  --color-ok: #1f7a4d;
+  --color-okbg: #e2f3ea;
+  --color-warn: #8a5a00;
+  --color-warnbg: #fdf1d8;
+  --color-esewa: #2e9b4f;
+  --color-autofill: #fff8db;
+  /* fb_blueprint additions */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px 0 rgba(0, 0, 0, 0.5);
+  --ease-fast: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-base: cubic-bezier(0.16, 1, 0.3, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: #14120f; --color-ink: #efe9df; --color-mut: #a39b8f; --color-card: #1f1c18; --color-line: #36312a;
+    --color-acc: #ff5c70; --color-ok: #62d49c; --color-okbg: #173527; --color-warn: #ffc65c; --color-warnbg: #3a2c10; --color-autofill: #3a3212;
+  }
+}
+@layer base {
+  html, body { background: var(--color-paper); color: var(--color-ink); }
+  body { margin: 0; -webkit-tap-highlight-color: transparent; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  /* Nothing may be wider than the screen: iOS gives date inputs and long words an intrinsic width. */
+  html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+  #root { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+  input, select, textarea { min-width: 0; max-width: 100%; }
+  input[type="date"] { -webkit-appearance: none; appearance: none; display: block; width: 100%; }
+  input[type="date"]::-webkit-date-and-time-value { text-align: left; }
+  img, video { max-width: 100%; }
+  h1, h2, p, b, span, dd { overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+@layer components {
+  .btn { @apply flex w-full min-h-[52px] items-center justify-center gap-2 rounded-2xl bg-ink px-4 font-bold text-paper disabled:opacity-40 focus-visible:outline-3 focus-visible:outline-acc; }
+  .btn-acc { @apply bg-acc text-white; }
+  .btn-alt { @apply border border-line bg-card text-ink; }
+  .btn-esewa { @apply bg-esewa text-white; }
+  .card { @apply min-w-0 rounded-[18px] border border-line bg-card p-4; }
+  .field-label { @apply mb-1 block text-[13px] font-bold text-mut; }
+  .field { @apply block min-h-12 w-full min-w-0 rounded-xl border border-line bg-card px-3 text-base outline-none focus:border-transparent focus:outline-2 focus:outline-acc; }
+  .field.auto { @apply border-yellow-400 bg-autofill; }
+  .pill { @apply inline-block whitespace-nowrap rounded-full px-2 py-0.5 text-xs font-bold; }
+  .mono { @apply font-mono text-[0.92em]; }
+}
+
+/* Print / save PDF of one digital bill (DigitalBill): only the card prints. */
+@media print {
+  body.printing-bill * { visibility: hidden !important; }
+  body.printing-bill .print-bill, body.printing-bill .print-bill * { visibility: visible !important; }
+  body.printing-bill .print-bill { position: absolute; left: 0; top: 0; width: 100%; }
+  body.printing-bill { background: #fff !important; }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "generic-nepal-bill",
+  "displayName": "Generic Nepali bill (no shop template yet)",
+  "isFallback": true,
+  "fields": {
+    "seller.pan":  { "required": true, "pattern": "^\\d{9}$", "minConfidence": 0.85 },
+    "seller.name": { "required": true },
+    "billNumber":  { "required": true, "pattern": "^[A-Za-z0-9/-]{1,20}$", "minConfidence": 0.85 },
+    "date":        { "required": true, "minConfidence": 0.8 },
+    "total":       { "required": true, "min": 1, "minConfidence": 0.85 }
+  },
+  "rules": {
+    "lineItemsMustSumToTotal": true,
+    "totalTolerance": 1,
+    "rejectFutureDates": true,
+    "maxAgeDays": 0,
+    "allowAnomalies": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "appId": "np.billbox.app",
+  "appName": "BillBox",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_billbox",
+      "iconColor": "#C8102E"
+    }
+  }
+}

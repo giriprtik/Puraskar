@@ -1,0 +1,34 @@
+{
+  "profiles": {
+    "phone": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "applicationUrl": "http://0.0.0.0:5080",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "Esewa__Mode": "Sandbox"
+      }
+    },
+    "local": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "applicationUrl": "http://localhost:5080",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "Esewa__Mode": "Sandbox"
+      }
+    },
+    "phone-live": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "applicationUrl": "http://0.0.0.0:5080",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Production",
+        "Esewa__Mode": "Production",
+        "Auth__ShowCodeInResponse": "true",
+        "Esewa__FormUrl": "https://epay.esewa.com.np/api/epay/main/v2/form",
+        "Esewa__StatusUrl": "https://epay.esewa.com.np/api/epay/transaction/status/"
+      }
+    }
+  }
+}
